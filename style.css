@@ -1,0 +1,143 @@
+/* --- Basic Reset and Typography --- */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Very light background */
+    color: #343a40;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 0.5em;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #007bff; /* Primary Blue for section titles */
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 1.3em;
+    color: #495057;
+    margin-top: 15px;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Header and Navigation --- */
+.site-header {
+    background-color: #343a40; /* Darker background */
+    color: #ffffff;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header h1 {
+    color: #ffffff;
+    margin: 0;
+}
+
+.site-header nav a {
+    color: #ffffff;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.site-header nav a:hover {
+    color: #17a2b8; /* Highlight color on hover */
+}
+
+/* --- Main Resume Container --- */
+main {
+    padding: 20px 5%;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff; /* White content area */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); /* Soft shadow for depth */
+}
+
+.resume-section {
+    margin-bottom: 30px;
+}
+
+/* --- Contact Info Section --- */
+.contact-info-section {
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 20px;
+}
+.contact-info-section p {
+    margin: 5px 0;
+}
+
+/* --- Experience & Projects --- */
+.job-entry, .project-entry, .edu-entry {
+    border-left: 3px solid #007bff;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+.company-info {
+    font-size: 0.95em;
+    color: #6c757d;
+    margin: 5px 0 10px 0;
+}
+
+ul {
+    padding-left: 20px;
+    list-style-type: disc;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* --- Skills --- */
+.skill-group h3 {
+    border-bottom: 1px dashed #ced4da;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+/* --- Footer --- */
+.site-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #343a40;
+    color: #fff;
+    font-size: 0.85em;
+}
+
+/* --- Responsive Design (Mobile Adjustments) --- */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .site-header nav {
+        margin-top: 10px;
+    }
+    
+    .site-header nav a {
+        margin: 0 8px;
+        font-size: 0.9em;
+    }
+}
